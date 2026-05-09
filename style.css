@@ -38,6 +38,12 @@ body {
   background-color: white;
 }
 
+.active {
+  background-color: skyblue;
+  color: white;
+  border-color: dodgerblue;
+}
+
 .progress-bar {
   height: 4px;
   width: 100%;
