@@ -1,3 +1,4 @@
+const indicator = document.getElementById('indicator');
 const prev = document.getElementById('prev');
 const next = document.getElementById('next');
 const circles = document.querySelectorAll('.circle');
@@ -18,6 +19,10 @@ next.addEventListener('click', () => {
             circle.classList.add('active');
         }  
     });
+
+    const actives = document.querySelectorAll('.active');
+
+    indicator.style.width = (actives.length - 1) / (circles.length - 1) * 100 + '%';
 });
 
 prev.addEventListener('click', () => {
@@ -34,4 +39,8 @@ prev.addEventListener('click', () => {
             circle.classList.remove('active');
         }  
     });
+
+    const actives = document.querySelectorAll('.active');
+
+    indicator.style.width = (actives.length - 1) / (circles.length - 1) * 100 + '%';
 });
