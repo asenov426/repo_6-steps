@@ -52,6 +52,13 @@ body {
   z-index: -1;
 }
 
+.indicator {
+  position: absolute;
+  height: 100%;
+  width: 0;
+  background-color: skyblue;
+}
+
 button {
   background-color: skyblue;
   color: white;
